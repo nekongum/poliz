@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
+import 'login_page.dart';
 import 'emergency_alert_page.dart';
 
 void main() => runApp(const GoodPolizApp());
@@ -19,7 +20,8 @@ class GoodPolizApp extends StatelessWidget {
         colorSchemeSeed: const Color(0xFF0F172A), // slate-900-ish
         useMaterial3: true,
       ),
-      home: const IncidentHomePage(),
+      home: const LoginPage(),
+      // home: const IncidentHomePage(),
     );
   }
 }
