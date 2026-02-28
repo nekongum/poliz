@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 import 'dart:convert';
-import 'dart:math';
 import 'package:http/http.dart' as http;
 
 // ต้อง import Incident และ RankBand Class จาก main.dart เพื่อใช้ Data Model
-import 'main.dart'; 
+import 'main.dart';
 
 // ====================================================================
 // FIX: ลบคลาส IncidentRanker ออกไปทั้งหมด เพราะ Logic อยู่ที่ Backend แล้ว
